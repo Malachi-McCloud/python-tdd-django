@@ -1,6 +1,10 @@
+from django.urls import resolve
 from django.test import TestCase
+from lists.views import home_page
 
 # Create your tests here.
-class smokeTest(TestCase):
-    def test_bad_maths(self):
-        self.assertEqual( 1 + 1, 3)
+class HomePageTest(TestCase):
+    def test_root_url_resolves_to_home_page_view(self):
+        # Resolve allows Django to internally resolve urls
+        found = resolve('/')
+        self.assertEqual(found.func, home_page)
