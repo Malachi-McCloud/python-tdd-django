@@ -1,0 +1,10 @@
+6==6
+asgiref==3.8.1
+Django==1.11
+django-utils-six==2.0
+pytz==2025.2
+selenium==3.141.0
+six==1.17.0
+sqlparse==0.5.3
+tzdata==2025.2
+urllib3==1.26.16
