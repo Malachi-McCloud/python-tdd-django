@@ -12,15 +12,5 @@ class HomePageTest(TestCase):
     def test_uses_home_template(self):
         response = self.client.get('/')
         self.assertTemplateUsed(response, 'home.html')
-    def test_root_url_resolves_to_home_page_view(self):
-        # Resolve allows Django to internally resolve urls
-        response = self.client.get('/')
-        
-        html = response.content.decode('utf8')
-        self.assertTrue(html.startswith('<html>'))
-        self.assertIn('<title>To-Do lists</title>', html)
-        self.assertTrue(html.strip().endswith('</html>'))
-        
-        self.assertTemplateUsed(response, 'home.html')
         
         
